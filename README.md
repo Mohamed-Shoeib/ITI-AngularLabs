@@ -1,5 +1,7 @@
 # AngularProject
 
+-- Angular Demo is Lab 2 : (Has Static Data and view Data of Template as ECommerce App)
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.6.
 
 ## Development server
