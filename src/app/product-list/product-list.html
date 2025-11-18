@@ -1,0 +1,31 @@
+<div class="text-center mx-4">
+  <p>Welcome to our shopping website, strat browsing</p>
+</div>
+<div class="container">
+  <div class="row">
+  <div class="col-md-3 mb-4" *ngFor="let prd of products">
+    <div class="card h-100 shadow-sm">
+      <div class="position-relative">
+        <img [src]="prd.image" class="card-img-top" alt="{{prd.name}}">
+        <span 
+          class="badge position-absolute top-0 start-0 m-2 px-2 py-1"
+          [ngClass]="{
+            'bg-success': prd.status === 'in stock',
+            'bg-danger': prd.status === 'out of stock'
+          }">
+          {{ prd.status }}
+        </span>
+      </div>
+      <div class="card-body">
+        <h5 class="card-title">{{ prd.name }}</h5>
+        <p class="card-text text-muted small">{{ prd.description }}</p>
+        <p class="fw-bold mb-1">${{ prd.price }}</p>
+        <p>⭐⭐⭐⭐⭐ {{ prd.rating }}</p>
+        <button class="btn btn-primary w-100" [disabled]="prd.status === 'out of stock'">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
